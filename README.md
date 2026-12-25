@@ -1,11 +1,23 @@
 # Quick study
 
-Short, self-contained study pages published with GitHub Pages. Each page is plain HTML and works in a browser with nothing to install.
+Short one-page study sheets for anyone who needs the key points fast. Plain HTML, nothing to install.
 
-Live site: https://cosmeticaura.github.io/quick-study/
+**[Open the site](https://cosmeticaura.github.io/quick-study/)** · [More projects](https://github.com/CosmeticAura)
 
-## Pages
+<img src="docs/screenshot.png" alt="Home page of the Quick study site with a card for the Arctic simulation" width="100%">
 
-- Arctic simulation (quick read): https://cosmeticaura.github.io/quick-study/arctic/
+## What's inside
+- Arctic simulation quick read: a 3 minute page with the position, facts, options and questions.
 
-Screenshot coming soon.
+## How to use
+1. Open the site.
+2. Pick a page and read it top to bottom.
+
+## Files
+| Folder | What it is |
+|---|---|
+| `arctic/` | Arctic simulation quick read |
+| `docs/` | Screenshot for this README |
+
+## Status
+Live, with one page so far.
